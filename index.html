@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RaceCore Datapack</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-effect"></div>
+
+    <nav class="sticky-nav">
+        <div class="nav-content">
+            <div class="logo-container">
+                <h1 class="logo">Race<span class="highlight">Core</span></h1>
+            </div>
+
+            <div class="nav-links">
+                <a href="#hero" class="nav-btn" data-i18n="nav_home">Home</a>
+                <a href="#info" class="nav-btn" data-i18n="nav_info">Information</a>
+                <a href="#faq" class="nav-btn" data-i18n="nav_faq">Guide / FAQ</a>
+            </div>
+
+            <div class="language-toggle">
+                <button id="lang-en" class="lang-btn active">EN</button>
+                <button id="lang-ru" class="lang-btn">RU</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Race<span class="highlight">Core</span></h1>
+                <p class="hero-subtitle" data-i18n="hero_desc">An advanced Minecraft datapack that transforms your
+                    gameplay. Choose your race, master unique abilities, and dominate the world.</p>
+
+                <div class="download-buttons">
+                    <a href="RaceCore_by_k3ng0T.zip" class="btn btn-primary" data-i18n="dl_datapack" download>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download Datapack (en)
+                    </a>
+                    <a href="RaceCore_by_k3ng0T_ru-ru.zip" class="btn btn-secondary" data-i18n="dl_resourcepack"
+                        download>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download Datapack (ru)
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#info">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Information Section -->
+        <section id="info" class="content-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="info_title">Available Races</h2>
+                    <p class="description" data-i18n="info_desc">Choose your path and master unique abilities. Each race
+                        offers a completely different playstyle.</p>
+                </div>
+
+                <div class="cards-grid">
+                    <!-- Dwarf -->
+                    <div class="card card-dwarf">
+                        <div class="card-icon">🪓</div>
+                        <h3 data-i18n="race_dwarf">Dwarf</h3>
+                        <ul class="traits-list">
+                            <li><span class="trait-icon">📏</span> <span data-i18n="dwarf_trait1">Reduced size (1.5
+                                    blocks)</span></li>
+                            <li><span class="trait-icon">🐢</span> <span data-i18n="dwarf_trait2">Slower (-15%
+                                    speed)</span></li>
+                            <li><span class="trait-icon">⛏️</span> <span data-i18n="dwarf_trait3">Haste
+                                    underground:</span>
+                                <ul>
+                                    <li data-i18n="dwarf_trait3_1">Haste IV below Y 50</li>
+                                    <li data-i18n="dwarf_trait3_2">Haste VI below Y -25</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Vampire -->
+                    <div class="card card-vampire">
+                        <div class="card-icon">🦇</div>
+                        <h3 data-i18n="race_vampire">Vampire</h3>
+                        <ul class="traits-list">
+                            <li><span class="trait-icon">☀️</span> <strong data-i18n="vampire_day">Daytime:</strong>
+                                <ul>
+                                    <li data-i18n="vampire_day1">-15% Speed</li>
+                                    <li data-i18n="vampire_day2">-20% Strength</li>
+                                    <li data-i18n="vampire_day3">18 HP (-2 from normal)</li>
+                                </ul>
+                            </li>
+                            <li><span class="trait-icon">🌙</span> <strong data-i18n="vampire_night">Nighttime:</strong>
+                                <ul>
+                                    <li class="positive" data-i18n="vampire_night1">+15% Speed</li>
+                                    <li class="positive" data-i18n="vampire_night2">+20% Strength</li>
+                                    <li class="positive" data-i18n="vampire_night3">24 HP (+4 from normal)</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Giant -->
+                    <div class="card card-giant">
+                        <div class="card-icon">🏔️</div>
+                        <h3 data-i18n="race_giant">Giant</h3>
+                        <ul class="traits-list">
+                            <li><span class="trait-icon">📏</span> <span data-i18n="giant_trait1">Larger size (2
+                                    blocks)</span>
+                                <ul>
+                                    <li data-i18n="giant_trait1_1">Jumps higher (1.5 blocks)</li>
+                                </ul>
+                            </li>
+                            <li><span class="trait-icon">🛡️</span> <span class="positive"
+                                    data-i18n="giant_trait2">Resistance I</span></li>
+                            <li><span class="trait-icon">🪨</span> <span class="positive"
+                                    data-i18n="giant_trait3">Reduced knockback (15%)</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="content-section alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="faq_title">Server Guide</h2>
+                    <p class="description" data-i18n="faq_desc">Essential commands for server administrators to manage
+                        the datapack.</p>
+                </div>
+
+                <div class="command-list">
+                    <div class="command-item">
+                        <div class="command-info">
+                            <h4 data-i18n="cmd_start_title">Start the Game</h4>
+                            <p data-i18n="cmd_start_desc">Initializes the datapack and prepares players.</p>
+                        </div>
+                        <code class="command-code">/function races:start</code>
+                    </div>
+
+                    <div class="command-item">
+                        <div class="command-info">
+                            <h4 data-i18n="cmd_roll_title">Roll Races</h4>
+                            <p data-i18n="cmd_roll_desc">Randomly assigns a race to participants.</p>
+                        </div>
+                        <code class="command-code text-mint">/function races:roll</code>
+                    </div>
+
+                    <div class="command-item">
+                        <div class="command-info">
+                            <h4 data-i18n="cmd_stop_title">Stop the Game</h4>
+                            <p data-i18n="cmd_stop_desc">Ends the current game and cleans up.</p>
+                        </div>
+                        <code class="command-code text-red">/function races:finish</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer_text">RaceCore Datapack by k3ng0T &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
