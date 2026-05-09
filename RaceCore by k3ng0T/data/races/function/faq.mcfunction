@@ -1,2 +1,2 @@
 #FAQ for moders
-tellraw @s [{"text":"[RaceCore]\n", "color":"gold"},{"text":"    To start the game: ","color":"white"},{"text":" /function races:start \n","color":"green"},{"text":"    To roll races: ","color":"white"},{"text":" /function races:roll \n","color":"aqua"},{"text":"    To stop the game: ","color":"white"},{"text":" /function races:finish","color":"red"},]
+tellraw @s [{"text":"[RaceCore]\n", "color":"gold"},{"text":"    Начать игру: ","color":"white"},{"text":" /function races:start \n","color":"green"},{"text":"    Для рандом выбора рассы: ","color":"white"},{"text":" /function races:roll \n","color":"aqua"},{"text":"    Завершить игру: ","color":"white"},{"text":" /function races:finish","color":"red"},]
