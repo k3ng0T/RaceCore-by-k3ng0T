@@ -54,7 +54,7 @@ const translations = {
 
         hero_desc: "Продвинутый датапак для Minecraft, который изменит ваш геймплей. Выберите расу, освойте уникальные способности и доминируйте в мире.",
         dl_datapack: "Скачать Датапак (en)",
-        dl_resourcepack: "Скачать Ресурспак (ru)",
+        dl_resourcepack: "Скачать Датапак (ru)",
 
         // Info Section
         info_title: "Доступные Расы",
