@@ -3,6 +3,7 @@
     "races:gnome",
     "races:vampire",
     "races:giant",
-    "races:info"
+    "races:info",
+    "races:roll"
   ]
 }
